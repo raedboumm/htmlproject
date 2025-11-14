@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar">
+      <div class="logo">My Portfolio</div>
+      <ul class="nav-list">
+        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
+        <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="section about">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-text">
+        My name is Raed. I am a beginner web developer who enjoys learning HTML and CSS and creating simple portfolio pages.
+      </p>
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Basic JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="work" class="section work">
+      <h2 class="section-title">Work</h2>
+      <article class="project-card">
+        <h3 class="project-title">Simple Portfolio</h3>
+        <p class="project-desc">A basic portfolio page built with semantic HTML and CSS.</p>
+      </article>
+      <article class="project-card">
+        <h3 class="project-title">Landing Page</h3>
+        <p class="project-desc">A small landing page for a fictional product.</p>
+      </article>
+    </section>
+
+    <section id="resume" class="section resume">
+      <h2 class="section-title">Resume</h2>
+      <table class="resume-table" border="1" cellpadding="8">
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Title</th>
+            <th>Place</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024</td>
+            <td>Web Development Student</td>
+            <td>Online</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>IT Basics Training</td>
+            <td>Tunisia</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="section-title">Contact</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-text">© 2025 Raed – All rights reserved.</p>
+  </footer>
+</body>
+</html>
